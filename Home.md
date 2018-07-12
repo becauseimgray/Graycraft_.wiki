@@ -14,7 +14,7 @@
 
 ![](http://i.imgur.com/XsAYBiT.png)
 
-* Increase the Memory to 2GB or more then hit the x button in the top right on the popup window. I suggestion 6GB
+* Increase the Memory to 2GB or more then hit the x button in the top right on the popup window. I suggest 6GB
 
 ![](http://i.imgur.com/zQyJZz2.png)
 
